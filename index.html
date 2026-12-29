@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Namma AI - Smart Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="logo">N</div>
+            <div>
+                <h2>Namma AI</h2>
+                <small>Your smart assistant</small>
+            </div>
+        </div>
+
+        <button class="new-chat" id="newChat">
+            + New Chat
+        </button>
+
+        <div class="side-info">
+            <h4>YOUR ASSISTANT</h4>
+            <p>Kannada + English</p>
+            <p>Powered by Gemini AI</p>
+        </div>
+
+        <div class="sidebar-bottom">
+            <p>Made with ❤️</p>
+            <small>Namma AI v1.0</small>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h3>Namma AI Assistant</h3>
+                <span class="online">
+                    ● Online assistant
+                </span>
+            </div>
+
+            <button id="clearChat" class="clear-btn">
+                Clear Chat
+            </button>
+        </header>
+
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome" id="welcome">
+                <div class="welcome-logo">N</div>
+
+                <h1>ನಮಸ್ಕಾರ! Welcome to Namma AI</h1>
+
+                <p>
+                    Your friendly AI assistant.
+                    Ask anything in Kannada or English.
+                </p>
+
+                <div class="suggestions">
+                    <button class="suggestion">
+                        Explain artificial intelligence
+                    </button>
+
+                    <button class="suggestion">
+                        ಕನ್ನಡದಲ್ಲಿ ವಿಜ್ಞಾನ ವಿವರಿಸಿ
+                    </button>
+
+                    <button class="suggestion">
+                        Give me Python project ideas
+                    </button>
+
+                    <button class="suggestion">
+                        Tell me a useful fact
+                    </button>
+                </div>
+            </div>
+
+            <div id="messages"></div>
+
+        </section>
+
+        <footer class="input-area">
+
+            <div class="input-box">
+                <textarea
+                    id="userInput"
+                    placeholder="Ask anything... / ಏನಾದರೂ ಕೇಳಿ..."
+                    rows="1"
+                ></textarea>
+
+                <button id="sendBtn" class="send-btn">
+                    ➤
+                </button>
+            </div>
+
+            <p class="footer-note">
+                Namma AI can make mistakes. Check important information.
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
